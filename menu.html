@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu – Bella Cucina</title>
+  <meta name="description" content="Explore our full menu of handmade pastas, wood-fired pizzas, antipasti, desserts and wines." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Bella<span>Cucina</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html#booking" class="btn-nav">Book a Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <p class="section-tag">Our Menu</p>
+      <h1>Every Dish,<br /><em>a Story</em></h1>
+      <p>Seasonal ingredients. Timeless Italian technique.</p>
+    </div>
+  </section>
+
+  <!-- MENU TABS -->
+  <section class="section menu-section">
+    <div class="container">
+      <!-- Filter Tabs -->
+      <div class="menu-tabs" role="tablist">
+        <button class="tab-btn active" data-tab="all" role="tab">All</button>
+        <button class="tab-btn" data-tab="antipasti" role="tab">Antipasti</button>
+        <button class="tab-btn" data-tab="pasta" role="tab">Pasta</button>
+        <button class="tab-btn" data-tab="pizza" role="tab">Pizza</button>
+        <button class="tab-btn" data-tab="mains" role="tab">Mains</button>
+        <button class="tab-btn" data-tab="desserts" role="tab">Desserts</button>
+        <button class="tab-btn" data-tab="drinks" role="tab">Drinks</button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid" id="menuGrid">
+
+        <!-- ANTIPASTI -->
+        <div class="menu-item" data-cat="antipasti">
+          <div class="menu-emoji">🫒</div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Bruschetta al Pomodoro</h3>
+              <span class="price">₹280</span>
+            </div>
+            <p>Grilled sourdough, cherry tomatoes, garlic, fresh basil, EVOO</p>
+            <span class="tag veg">Veg</span>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="antipasti">
+          <div class="menu-emoji">🧀</div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Burrata con Prosciutto</h3>
+              <span class="price">₹520</span>
+            </div>
+            <p>Creamy burrata, Parma ham, rocket leaves, truffle honey drizzle</p>
+            <span class="tag nonveg">Non-Veg</span>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="antipasti">
+          <div class="menu-emoji">🦑</div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Calamari Fritti</h3>
+              <span class="price">₹480</span>
+            </div>
+            <p>Lightly battered squid rings, lemon aioli, marinara dip</p>
+            <span class="tag nonveg">Non-Veg</span>
+          </div>
+        </div>
+
+        <!-- PASTA -->
+        <div class="menu-item" data-cat="pasta">
+          <div class="menu-emoji">🍝</div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Cacio e Pepe</h3>
+              <span class="price">₹680</span>
+            </div>
+            <p>Spaghetti, Pecorino Romano, Parmigiano, freshly cracked black pepper</p>
+            <span class="tag veg">Veg</span><span class="tag chef">Chef's Pick</span>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="pasta">
+          <div class="menu-emoji">🍝</div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Tagliatelle al Ragù</h3>
+              <span class="price">₹780</span>
+            </div>
+            <p>Slow-cooked Bolognese beef ragù, egg tagliatelle, Parmigiano</p>
+            <span class="tag nonveg">Non-Veg</span>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="pasta">
+          <div class="menu-emoji">🍝</div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Penne Arrabbiata</h3>
+              <span class="price">₹580</span>
+            </div>
+            <p>San Marzano tomatoes, garlic, Calabrian chilli, fresh parsley</p>
+            <span class="tag veg">Veg</span><span class="tag spicy">Spicy</span>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="pasta">
+          <div class="menu-emoji">🍝</div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Carbonara Romana</h3>
+              <span class="price">₹720</span>
+            </div>
+            <p>Rigatoni, guanciale, egg yolk, Pecorino, black pepper — no cream</p>
+            <span class="tag nonveg">Non-Veg</span>
+          </div>
+        </div>
+
+        <!-- PIZZA -->
+        <div class="menu-item" data-cat="pizza">
+          <div class="menu-emoji">🍕</div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Margherita DOC</h3>
+              <span class="price">₹750</span>
+            </div>
+            <p>San Marzano tomatoes, buffalo mozzarella DOP, fresh basil, EVOO</p>
+            <span class="tag veg">Veg</span><span class="tag chef">Chef's Pick</span>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="pizza">
+          <div class="menu-emoji">🍕</div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Diavola</h3>
+              <span class="price">₹890</span>
+            </div>
+            <p>Spicy Calabrese salami, fior di latte, tomato, chilli oil</p>
+            <span class="tag nonveg">Non-Veg</span><span class="tag spicy">Spicy</span>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="pizza">
+          <div class="menu-emoji">🍕</div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Quattro Formaggi</h3>
+              <span class="price">₹860</span>
+            </div>
+            <p>Mozzarella, gorgonzola, fontina, Parmigiano, walnuts</p>
+            <span class="tag veg">Veg</span>
+          </div>
+        </div>
+
+        <!-- MAINS -->
+        <div class="menu-item" data-cat="mains">
+          <div class="menu-emoji">🥩</div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Bistecca alla Fiorentina</h3>
+              <span class="price">₹1,850</span>
+            </div>
+            <p>T-bone steak, rosemary, garlic, lemon — grilled over charcoal</p>
+            <span class="tag nonveg">Non-Veg</span>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="mains">
+          <div class="menu-emoji">🐟</div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Branzino al Forno</h3>
+              <span class="price">₹1,250</span>
+            </div>
+            <p>Whole baked sea bass, capers, olives, cherry tomatoes, white wine</p>
+            <span class="tag nonveg">Non-Veg</span>
+          </div>
+        </div>
+
+        <!-- DESSERTS -->
+        <div class="menu-item" data-cat="desserts">
+          <div class="menu-emoji">🍮</div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Tiramisu Classico</h3>
+              <span class="price">₹320</span>
+            </div>
+            <p>Mascarpone, espresso-soaked savoiardi, dark cocoa dusting</p>
+            <span class="tag veg">Veg</span><span class="tag chef">Chef's Pick</span>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="desserts">
+          <div class="menu-emoji">🍨</div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Panna Cotta al Limone</h3>
+              <span class="price">₹280</span>
+            </div>
+            <p>Silky vanilla cream, Amalfi lemon curd, fresh berries</p>
+            <span class="tag veg">Veg</span>
+          </div>
+        </div>
+
+        <!-- DRINKS -->
+        <div class="menu-item" data-cat="drinks">
+          <div class="menu-emoji">🍷</div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Chianti Classico DOCG</h3>
+              <span class="price">₹620/glass</span>
+            </div>
+            <p>Tuscany's iconic red. Sangiovese-forward, earthy, long finish.</p>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="drinks">
+          <div class="menu-emoji">☕</div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3>Espresso Romano</h3>
+              <span class="price">₹120</span>
+            </div>
+            <p>Double ristretto, lemon zest on the side</p>
+            <span class="tag veg">Veg</span>
+          </div>
+        </div>
+
+      </div><!-- end menu-grid -->
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Ready to Order?</h2>
+      <p>Book your table and we'll have your favourites ready.</p>
+      <a href="contact.html#booking" class="btn-primary">Reserve Now</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="logo">Bella<span>Cucina</span></p>
+        <p>Authentic Italian flavours, lovingly crafted since 1998.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Find Us</h4>
+        <p>📍 12 Pasta Lane, Tirupati, AP 517001</p>
+        <p>📞 +91 98765 43210</p>
+        <p>✉️ hello@bellacucina.in</p>
+        <p>🕐 Tue–Sun: 12pm – 10:30pm</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Bella Cucina. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>
